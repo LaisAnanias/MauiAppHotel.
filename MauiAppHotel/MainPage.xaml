@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.MainPage"
+             Title="Hotel Paradise"
+             BackgroundColor="#F4F7FB">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="25" Spacing="25">
+
+            <Frame
+                BackgroundColor="#1E3A5F"
+                CornerRadius="25"
+                Padding="25"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Image
+                        Source="dotnet_bot.png"
+                        HeightRequest="160"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="Hotel Paradise"
+                        FontSize="34"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        HorizontalOptions="Center"/>
+
+                    <Label
+                        Text="Conforto, luxo e praticidade em um só lugar"
+                        FontSize="17"
+                        TextColor="#D6E4F0"
+                        HorizontalTextAlignment="Center"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Label
+                Text="Serviços Disponíveis"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="#1E3A5F"/>
+
+            <Frame
+                BackgroundColor="White"
+                CornerRadius="20"
+                Padding="20"
+                HasShadow="True">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <Label
+                        Text="🛏 Quartos Premium"
+                        FontSize="18"/>
+
+                    <Label
+                        Text="🍽 Restaurante incluso"
+                        FontSize="18"/>
+                    <Label
+                        Text="🏊 Piscina aquecida"
+                        FontSize="18"/>
+
+                    <Label
+                        Text="📶 Wi‑Fi gratuito"
+                        FontSize="18"/>
+
+                </VerticalStackLayout>
+
+            </Frame>
+
+            <Button
+                Text="Sobre o Aplicativo"
+                Clicked="IrSobreClicked"
+                BackgroundColor="#1E3A5F"
+                TextColor="White"
+                FontSize="18"
+                HeightRequest="55"
+                CornerRadius="18"/>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+
+</ContentPage>
